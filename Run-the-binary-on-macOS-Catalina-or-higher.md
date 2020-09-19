@@ -9,4 +9,4 @@ Run the following command to remove all extended attributes macOS created for th
 xattr -c evernote2md
 ```
 
-You will not get any warnings after this operation. Despite the fact that they actually cannot verify the developer, the code is open-source and free malware.
+You will not get any warnings after this operation. Despite the fact that they actually cannot verify the developer, the code is open-source and malware-free.
